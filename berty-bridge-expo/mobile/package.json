@@ -3,7 +3,7 @@
   "main": "expo/AppEntry.js",
   "version": "1.0.0",
   "scripts": {
-    "prepare": "npm install --include=dev --prefix .. && npm run prepare --prefix ..",
+    "prepare": "npm install --include=dev --legacy-peer-deps=false --prefix .. && npm run prepare --prefix ..",
     "start": "expo start",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
