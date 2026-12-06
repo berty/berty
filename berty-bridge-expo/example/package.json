@@ -10,10 +10,10 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "54",
+    "expo": "58",
     "protobufjs": "^7.6.5",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.88.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
